@@ -1,6 +1,6 @@
 {
- "next": 29,
- "last_date": "2026-12-13",
+ "next": 30,
+ "last_date": "2026-12-15",
  "history": [
   {
    "story": "ep001.json",
@@ -117,6 +117,10 @@
   {
    "story": "ep029.json",
    "date": "2026-12-13"
+  },
+  {
+   "story": "ep030.json",
+   "date": "2026-12-15"
   }
  ]
 }
